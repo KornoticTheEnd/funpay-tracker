@@ -1,5 +1,5 @@
 day,server,side,units,eur
-2026-11-17,(EU) PvE,Alliance,911.0,292.79
+2026-11-17,(EU) PvE,Alliance,911.0,292.78999999999996
 2026-11-17,(EU) PvE,Horde,525.0,203.54
 2026-11-17,(EU) PvP,Alliance,3491.0,1263.78
 2026-11-17,(EU) PvP,Horde,3234.0,760.741
@@ -61,7 +61,7 @@ day,server,side,units,eur
 2026-11-22,(NA) Roleplay PvE,Horde,10.0,10.600000000000001
 2026-11-22,(NA) Roleplay PvP,Alliance,30.0,34.35
 2026-11-22,(NA) Roleplay PvP,Horde,45.0,36.45
-2026-11-23,(EU) PvE,Alliance,3759.0,767.757
+2026-11-23,(EU) PvE,Alliance,3759.0,767.7570000000001
 2026-11-23,(EU) PvE,Horde,5415.0,995.3670000000001
 2026-11-23,(EU) PvP,Alliance,3565.0,724.436
 2026-11-23,(EU) PvP,Horde,7877.0,1456.028
@@ -89,7 +89,7 @@ day,server,side,units,eur
 2026-11-25,(EU) Roleplay PvE,Alliance,24.0,28.8
 2026-11-25,(EU) Roleplay PvE,Horde,80.0,40.8
 2026-11-25,(EU) Roleplay PvP,Alliance,30.0,11.700000000000001
-2026-11-25,(EU) Roleplay PvP,Horde,287.0,65.74
+2026-11-25,(EU) Roleplay PvP,Horde,287.0,65.74000000000001
 2026-11-25,(NA) PvE,Alliance,596.0,170.43
 2026-11-25,(NA) PvE,Horde,191.0,65.53999999999999
 2026-11-25,(NA) PvP,Alliance,880.0,269.1
@@ -150,11 +150,12 @@ day,server,side,units,eur
 2026-11-29,(NA) PvP,Horde,1540.0,442.93
 2026-11-29,(NA) Roleplay PvE,Horde,17.0,14.79
 2026-11-29,(NA) Roleplay PvP,Alliance,17.0,9.520000000000001
-2026-11-30,(EU) PvE,Alliance,370.0,50.37
+2026-11-30,(EU) PvE,Alliance,719.0,107.606
 2026-11-30,(EU) PvE,Horde,575.0,86.17
 2026-11-30,(EU) PvP,Alliance,320.0,53.99
-2026-11-30,(EU) PvP,Horde,6010.0,1229.44
+2026-11-30,(EU) PvP,Horde,7037.0,1402.092
 2026-11-30,(EU) Roleplay PvP,Alliance,35.0,26.25
-2026-11-30,(NA) PvE,Alliance,720.0,196.9
+2026-11-30,(NA) PvE,Alliance,775.0,211.0
 2026-11-30,(NA) PvE,Horde,225.0,54.0
-2026-11-30,(NA) PvP,Horde,180.0,54.0
+2026-11-30,(NA) PvP,Horde,185.0,55.5
+2026-11-30,(NA) Roleplay PvP,Horde,60.0,52.2
