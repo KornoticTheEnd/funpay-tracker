@@ -1,5 +1,5 @@
 day,server,side,units,eur
-2026-11-17,(EU) PvE,Alliance,911.0,292.78999999999996
+2026-11-17,(EU) PvE,Alliance,911.0,292.79
 2026-11-17,(EU) PvE,Horde,525.0,203.54
 2026-11-17,(EU) PvP,Alliance,3491.0,1263.78
 2026-11-17,(EU) PvP,Horde,3234.0,760.741
@@ -8,7 +8,7 @@ day,server,side,units,eur
 2026-11-17,(NA) PvP,Horde,245.0,98.0
 2026-11-18,(EU) PvE,Alliance,2050.0,770.99
 2026-11-18,(EU) PvE,Horde,1502.0,499.82
-2026-11-18,(EU) PvP,Alliance,3128.0,1337.8100000000002
+2026-11-18,(EU) PvP,Alliance,3128.0,1337.81
 2026-11-18,(EU) PvP,Horde,3370.0,797.74
 2026-11-18,(EU) Roleplay PvP,Alliance,15.0,26.7
 2026-11-18,(NA) PvE,Alliance,1418.0,741.95
@@ -37,7 +37,7 @@ day,server,side,units,eur
 2026-11-20,(NA) PvP,Horde,280.0,128.8
 2026-11-20,(NA) Roleplay PvP,Alliance,100.0,195.0
 2026-11-21,(EU) PvE,Alliance,929.0,280.5
-2026-11-21,(EU) PvE,Horde,2842.0,678.42
+2026-11-21,(EU) PvE,Horde,2842.0,678.4200000000001
 2026-11-21,(EU) PvP,Alliance,2709.0,780.1
 2026-11-21,(EU) PvP,Horde,6300.0,1291.6399999999999
 2026-11-21,(EU) Roleplay PvE,Alliance,30.0,18.3
@@ -84,12 +84,12 @@ day,server,side,units,eur
 2026-11-24,(NA) Roleplay PvP,Horde,71.0,71.01
 2026-11-25,(EU) PvE,Alliance,2898.0,430.30899999999997
 2026-11-25,(EU) PvE,Horde,7112.0,916.1460000000001
-2026-11-25,(EU) PvP,Alliance,7801.0,1306.746
+2026-11-25,(EU) PvP,Alliance,7801.0,1306.7459999999999
 2026-11-25,(EU) PvP,Horde,11265.0,1962.17
 2026-11-25,(EU) Roleplay PvE,Alliance,24.0,28.8
 2026-11-25,(EU) Roleplay PvE,Horde,80.0,40.8
 2026-11-25,(EU) Roleplay PvP,Alliance,30.0,11.700000000000001
-2026-11-25,(EU) Roleplay PvP,Horde,287.0,65.74
+2026-11-25,(EU) Roleplay PvP,Horde,287.0,65.74000000000001
 2026-11-25,(NA) PvE,Alliance,254.0,71.47
 2026-11-25,(NA) PvE,Horde,191.0,65.53999999999999
 2026-11-25,(NA) PvP,Alliance,880.0,269.1
@@ -175,8 +175,12 @@ day,server,side,units,eur
 2026-12-01,(NA) Roleplay PvE,Alliance,340.0,261.8
 2026-12-01,(NA) Roleplay PvE,Horde,73.0,56.56
 2026-12-01,(NA) Roleplay PvP,Alliance,63.0,48.51
-2026-12-02,(EU) PvP,Alliance,1103.0,178.865
-2026-12-02,(EU) PvP,Horde,1541.0,210.774
+2026-12-02,(EU) PvE,Alliance,150.0,18.3
+2026-12-02,(EU) PvP,Alliance,1333.0,215.895
+2026-12-02,(EU) PvP,Horde,1475.0,203.154
+2026-12-02,(EU) Roleplay PvE,Alliance,1.0,0.45
 2026-12-02,(EU) Roleplay PvP,Horde,1.0,0.36
 2026-12-02,(NA) PvE,Alliance,200.0,48.0
-2026-12-02,(NA) PvE,Horde,450.0,83.7
+2026-12-02,(NA) PvE,Horde,460.0,85.56
+2026-12-02,(NA) PvP,Horde,58.0,14.5
+2026-12-02,(NA) Roleplay PvP,Alliance,37.0,24.42
